@@ -99,6 +99,8 @@
       <a href="company.html">Company</a>
       <a href="roadmap.html">Roadmap</a>
       <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="https://www.linkedin.com/in/jesse-binstock/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="technical.html">Technical notes</a>
       <a href="https://blog.dtm-system.com" target="_blank" rel="noopener">Blog</a>
     </nav>
@@ -138,7 +140,7 @@
     (function() {
       var params = new URLSearchParams(window.location.search);
       var ref = params.get('ref') || '';
-      var subjects = {beta: 'Private beta interest', consulting: 'Consulting enquiry', technical: 'Technical review request'};
+      var subjects = {beta: 'Pilot interest', consulting: 'Consulting enquiry', technical: 'Technical review request'};
       if (subjects[ref]) {
         var s = document.querySelector('input[name="_subject"]');
         var t = document.querySelector('input[name="topic"]');
